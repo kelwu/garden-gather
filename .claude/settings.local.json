@@ -1,0 +1,9 @@
+{
+  "permissions": {
+    "allow": [
+      "WebFetch(domain:preview--verdant-vendor-exchange.lovable.app)",
+      "WebSearch",
+      "WebFetch(domain:www.pexels.com)"
+    ]
+  }
+}
